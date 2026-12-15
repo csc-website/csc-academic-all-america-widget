@@ -1,8 +1,10 @@
+
 name: Update Academic All-America Stories
 
 on:
   schedule:
-    - cron: "37 * * * *"
+    - cron: "3 12 * * *"
+      timezone: "America/New_York"
   workflow_dispatch:
 
 permissions:
